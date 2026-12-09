@@ -69,7 +69,7 @@ UX and review default to Opus through the bundled Claude Code adapter. To use an
 
 ## Install
 
-You need Codex Desktop and its CLI, Git, Node.js 22 or later, and an authenticated GitHub CLI (`gh`) for github.com. For the built-in UX and review specialists, install the Claude Code CLI and sign in with a Claude subscription. On Windows, put the native `claude.exe` on your PATH.
+You need Codex Desktop and its CLI, Git, Node.js 26.13.1, and an authenticated GitHub CLI (`gh`) for github.com. For the built-in UX and review specialists, install the Claude Code CLI and sign in with a Claude subscription. On Windows, put the native `claude.exe` on your PATH.
 
 Run these commands once per Codex profile:
 
